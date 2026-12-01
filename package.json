@@ -1,0 +1,23 @@
+
+{
+  "name": "f24a-247237-lab11",
+  "version": "1.0.0",
+  "description": "Lab 11 - The Bolt Counter",
+  "main": "server.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "server": "node server.js",
+    "client": "vite"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.1.0"
+  }
+}
